@@ -1,0 +1,11 @@
+scenario,monthly_income_inr,annual_rate,living_expenses_inr,existing_obligations_inr,collateral_inr,pd,corporate_cfads_multiplier
+Base,60000,0.12,20000,15000,400000,0.05,1
+Income -10%,54000,0.12,20000,15000,400000,0.05,1
+Income -20%,48000,0.12,20000,15000,400000,0.05,1
+Rate +100bp,60000,0.13,20000,15000,400000,0.05,1
+Rate +200bp,60000,0.14,20000,15000,400000,0.05,1
+Living expense inflation,60000,0.12,24000,15000,400000,0.05,1
+Additional debt,60000,0.12,20000,20000,400000,0.05,1
+Collateral decline,60000,0.12,20000,15000,300000,0.05,1
+Corporate CFO deterioration,60000,0.12,20000,15000,400000,0.05,0.75
+Combined severe,48000,0.14,24000,20000,300000,0.1,0.75

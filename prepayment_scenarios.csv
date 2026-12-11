@@ -1,0 +1,3 @@
+case,month,amount_inr
+partial_prepayment,12,50000
+full_prepayment,12,300000

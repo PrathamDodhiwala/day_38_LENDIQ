@@ -1,0 +1,67 @@
+test_id,test,inputs,formula,expected,tolerance,actual,status
+T001,emi_inr,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",emi_inr,9964.29294385535,1e-06,,Pending
+T002,dti,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",dti,0.25,1e-06,,Pending
+T003,foir,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",foir,0.4160715490642558,1e-06,,Pending
+T004,disposable_income_inr,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",disposable_income_inr,15035.70705614465,1e-06,,Pending
+T005,repayment_capacity_inr,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",repayment_capacity_inr,25000,1e-06,,Pending
+T006,max_affordable_emi_inr,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",max_affordable_emi_inr,12000.0,1e-06,,Pending
+T007,max_affordable_principal_inr,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",max_affordable_principal_inr,361290.06044728955,1e-06,,Pending
+T008,ltv,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",ltv,0.75,1e-06,,Pending
+T009,collateral_coverage,"{'application_id': 'DEMO', 'product_id': 'VL', 'monthly_income_inr': 60000, 'existing_obligations_inr': 15000, 'living_expenses_inr': 20000, 'requested_amount_inr': 300000, 'annual_rate': 0.12, 'tenure_months': 36, 'collateral_inr': 400000, 'credit_history_months': 48, 'previous_delinquencies': 0, 'previous_defaults': 0, 'pd': 0.05, 'documentation_complete': True, 'annual_cfads_inr': None}",collateral_coverage,1.3333333333333333,1e-06,,Pending
+T010,First month interest_accrued_inr,"300000,12%,36 months",interest_accrued_inr,3000.0,1e-06,,Pending
+T011,First month principal_repayment_inr,"300000,12%,36 months",principal_repayment_inr,6964.292943855349,1e-06,,Pending
+T012,First month closing_principal_inr,"300000,12%,36 months",closing_principal_inr,293035.70705614466,1e-06,,Pending
+T013,First month scheduled_payment_inr,"300000,12%,36 months",scheduled_payment_inr,9964.29294385535,1e-06,,Pending
+T014,standard total_interest_inr,standard; see scenario schedule,total_interest_inr,58714.54597879298,1e-06,,Pending
+T015,standard closing_principal_inr,standard; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T016,standard apr,standard; see scenario schedule,apr,0.13466360550468326,1e-06,,Pending
+T017,zero_interest total_interest_inr,zero_interest; see scenario schedule,total_interest_inr,0.0,1e-06,,Pending
+T018,zero_interest closing_principal_inr,zero_interest; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T019,zero_interest apr,zero_interest; see scenario schedule,apr,0.006550862907794164,1e-06,,Pending
+T020,fixed total_interest_inr,fixed; see scenario schedule,total_interest_inr,58714.54597879298,1e-06,,Pending
+T021,fixed closing_principal_inr,fixed; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T022,fixed apr,fixed; see scenario schedule,apr,0.13466360550468326,1e-06,,Pending
+T023,floating total_interest_inr,floating; see scenario schedule,total_interest_inr,63486.94949501899,1e-06,,Pending
+T024,floating closing_principal_inr,floating; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T025,floating apr,floating; see scenario schedule,apr,0.14438042475811774,1e-06,,Pending
+T026,partial_prepayment total_interest_inr,partial_prepayment; see scenario schedule,total_interest_inr,46869.239873258084,1e-06,,Pending
+T027,partial_prepayment closing_principal_inr,partial_prepayment; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T028,partial_prepayment apr,partial_prepayment; see scenario schedule,apr,0.1364036706607199,1e-06,,Pending
+T029,full_prepayment total_interest_inr,full_prepayment; see scenario schedule,total_interest_inr,31246.849081032316,1e-06,,Pending
+T030,full_prepayment closing_principal_inr,full_prepayment; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T031,full_prepayment apr,full_prepayment; see scenario schedule,apr,0.14064521456059365,1e-06,,Pending
+T032,moratorium_serviced total_interest_inr,moratorium_serviced; see scenario schedule,total_interest_inr,62701.634386712925,1e-06,,Pending
+T033,moratorium_serviced closing_principal_inr,moratorium_serviced; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T034,moratorium_serviced apr,moratorium_serviced; see scenario schedule,apr,0.13416691464364838,1e-06,,Pending
+T035,moratorium_capitalised total_interest_inr,moratorium_capitalised; see scenario schedule,total_interest_inr,64419.147610264736,1e-06,,Pending
+T036,moratorium_capitalised closing_principal_inr,moratorium_capitalised; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T037,moratorium_capitalised apr,moratorium_capitalised; see scenario schedule,apr,0.13397182563015186,1e-06,,Pending
+T038,balloon total_interest_inr,balloon; see scenario schedule,total_interest_inr,75143.03065252867,1e-06,,Pending
+T039,balloon closing_principal_inr,balloon; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T040,balloon apr,balloon; see scenario schedule,apr,0.1330987768951235,1e-06,,Pending
+T041,interest_only total_interest_inr,interest_only; see scenario schedule,total_interest_inr,108000.0,1e-06,,Pending
+T042,interest_only closing_principal_inr,interest_only; see scenario schedule,closing_principal_inr,0,1e-06,,Pending
+T043,interest_only apr,interest_only; see scenario schedule,apr,0.13130559047757284,1e-06,,Pending
+T044,Policy monthly_income_inr,{'monthly_income_inr': 0},assess(base with override),Insufficient information,0,,Pending
+T045,Policy tenure_months,{'tenure_months': 0},assess(base with override),Insufficient information,0,,Pending
+T046,Policy collateral_inr,{'collateral_inr': 0},assess(base with override),Insufficient information,0,,Pending
+T047,Policy living_expenses_inr,{'living_expenses_inr': -1},assess(base with override),Insufficient information,0,,Pending
+T048,Policy documentation_complete,{'documentation_complete': False},assess(base with override),Insufficient information,0,,Pending
+T049,Policy requested_amount_inr,{'requested_amount_inr': 5000000},assess(base with override),Does not meet illustrative policy,0,,Pending
+T050,Policy previous_defaults,{'previous_defaults': 1},assess(base with override),Requires manual review,0,,Pending
+T051,Policy credit_history_months,{'credit_history_months': 1},assess(base with override),Requires manual review,0,,Pending
+T052,Stress Base,Base,FOIR,0.4160715490642558,1e-06,,Pending
+T053,Stress Income -10%,Income -10%,FOIR,0.46230172118250645,1e-06,,Pending
+T054,Stress Income -20%,Income -20%,FOIR,0.5200894363303198,1e-06,,Pending
+T055,Stress Rate +100bp,Rate +100bp,FOIR,0.4184697600164599,1e-06,,Pending
+T056,Stress Rate +200bp,Rate +200bp,FOIR,0.42088814879012754,1e-06,,Pending
+T057,Stress Living expense inflation,Living expense inflation,FOIR,0.4160715490642558,1e-06,,Pending
+T058,Stress Additional debt,Additional debt,FOIR,0.4994048823975891,1e-06,,Pending
+T059,Stress Collateral decline,Collateral decline,FOIR,0.4160715490642558,1e-06,,Pending
+T060,Stress Corporate CFO deterioration,Corporate CFO deterioration,FOIR,0.4160715490642558,1e-06,,Pending
+T061,Stress Combined severe,Combined severe,FOIR,0.6302768526543261,1e-06,,Pending
+T062,Corporate Working capital,Working capital,annual CFADS / service,1.6153752972223263,1e-06,,Pending
+T063,Corporate Machinery,Machinery,annual CFADS / service,2.3011578972791638,1e-06,,Pending
+T064,Corporate Expansion,Expansion,annual CFADS / service,2.111310689792774,1e-06,,Pending
+T065,Optimisation,300000; rate grid 10/11/12%; months 12-84,min feasible total interest,38950.88881937496,1e-06,,Pending
+T066,Infeasible,3000000; same income and collateral,LTV and affordability,No feasible offer,0,,Pending

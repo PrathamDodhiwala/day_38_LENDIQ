@@ -1,0 +1,3 @@
+case,principal_inr,months,first_payment_inr,total_repayment_inr,total_interest_inr,upfront_fee_inr,apr,closing_principal_inr
+moratorium_serviced,300000,36,3000.0,362701.6343867129,62701.634386712925,3000,0.13416691464364838,0
+moratorium_capitalised,300000,36,0,364419.1476102648,64419.147610264736,3000,0.13397182563015186,0

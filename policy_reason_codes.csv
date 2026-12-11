@@ -1,0 +1,17 @@
+code,priority,status,condition,override
+INPUT,1,Insufficient information,Missing required fields or invalid values,Human review; evidence and rationale required
+DOC,1,Insufficient information,Documents incomplete,Human review; evidence and rationale required
+COLLATERAL_MISSING,1,Insufficient information,Secured product without positive collateral,Human review; evidence and rationale required
+CFADS_MISSING,1,Insufficient information,Business CFADS unavailable,Human review; evidence and rationale required
+AMOUNT,2,Does not meet illustrative policy,Outside inclusive product amount bounds,Human review; evidence and rationale required
+TENURE,2,Does not meet illustrative policy,Outside inclusive tenure bounds,Human review; evidence and rationale required
+RATE,2,Does not meet illustrative policy,Outside indicative rate range,Human review; evidence and rationale required
+INCOME,2,Does not meet illustrative policy,Income below product minimum,Human review; evidence and rationale required
+FOIR,2,Does not meet illustrative policy,FOIR above product cap,Human review; evidence and rationale required
+BUFFER,2,Does not meet illustrative policy,Disposable income below 10000 INR,Human review; evidence and rationale required
+LTV,2,Does not meet illustrative policy,Gross LTV above product cap,Human review; evidence and rationale required
+DSCR,2,Does not meet illustrative policy,Business annual CFADS / annual total debt service below minimum,Human review; evidence and rationale required
+HISTORY,3,Requires manual review,Credit history under 12 months,Human review; evidence and rationale required
+DELINQUENCY,3,Requires manual review,Any previous delinquency,Human review; evidence and rationale required
+DEFAULT,3,Requires manual review,Any previous default,Human review; evidence and rationale required
+PD,3,Requires manual review,Illustrative PD above 10%,Human review; evidence and rationale required
